@@ -6,10 +6,13 @@ Simple setup guide for running the project locally.
 
 ## 1. Project Overview
 
-This is an AI-based interview preparation app with:
+This is an AI-based interview preparation app where:
 
-- User dashboard for practice and AI interviews.
-- Admin dashboard for scheduling interviews for users.
+- Users can **learn** from curated questions and AI-generated answers.
+- Users can take **mock AI interviews** with realtime feedback (text and voice-based).
+- Users can give **scheduled interviews** created by the admin.
+- Admin can **schedule HR / Technical / Behavioral interviews** for users and see their completion status.
+- All interview **statuses** (scheduled, in-progress, completed) are reflected on both user and admin dashboards.
 
 This README focuses only on how to set up and run the project.
 
